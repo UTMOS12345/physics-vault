@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite them as below."
+title: "Physics Vault: physics notes, lessons and experiments derived from zero"
+authors:
+  - given-names: "Maksudali"
+    alias: "UTMOS12345"
+license: CC-BY-4.0
+url: "https://UTMOS12345.github.io/physics-vault/"
+repository-code: "https://github.com/UTMOS12345/physics-vault"
+keywords:
+  - physics
+  - electrodynamics
+  - muon g-2
+  - olympiad
+  - open notes
