@@ -1,3 +1,8 @@
 extends: default
 configuration:
   pageTitle: Physics Vault
+  baseUrl: utmos12345.github.io/physics-vault
+plugins:
+  - source: "@quartz-community/explorer"
+    options:
+      folderClickBehavior: collapse # clicking a folder opens/closes it, like in Obsidian
