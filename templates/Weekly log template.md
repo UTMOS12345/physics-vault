@@ -5,24 +5,25 @@ week-of: {{date}}
 
 ## Studied this week
 
-- Feynman: 
+- Reading: 
 - Problems: 
 - Math: 
-- Project: 
+- IYPT: 
 
-## Problems
+## Problem solving
 
-| Problem | Result (✓ / H / ×) | Redo on |
-|:--|:--|:--|
-| | | |
+- Saturday set:  / 3
+- Mistakes: K  · I  · A  · T 
+- My 2 problem cards this week: 
+- Still waiting in *Today*: (more than 10? no new cards)
 
-## Idea log (3 lines per session)
+## The one thing I learned
 
-- **Learned:** 
-- **Key trick:** 
-- **Still unclear:** 
+
+## The one thing to fix
+
 
 ## Next week
 
-- [ ] 
+- [ ] Things to get for Saturday's experiment: 
 - [ ] 

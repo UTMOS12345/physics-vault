@@ -10,7 +10,8 @@ My physics notes: electrodynamics from zero, cheat sheets, lessons, the Muon g-2
 
 ## 🗺️ Roadmap
 
-- [[Physics Roadmap v2]]: the routine, the review cycle, and the path (Feynman → least action → quantum → university level)
+- [[Physics Roadmap v5]]: **the current plan**, day by day for 28 weeks: a science track (Feynman → least action → quantum) and an engineering track (all 17 IYPT 2027 problems)
+- [[Physics Roadmap v2]]: the earlier plan, with the routine, the review cycle and the university-level path
 - [[Physics Path (v1)]]: the first version
 
 ## ⚡ Electrodynamics from Zero
@@ -80,7 +81,7 @@ Every LaTeX original is in the `PDFs` folder, ready to print.
 
 | Topic | PDFs |
 |:--|:--|
-| Roadmap | [[Physics_Roadmap_v2.pdf]] · [[Physics_Path.pdf]] |
+| Roadmap | [[Physics_Roadmap_v5.pdf]] · [[Physics_Roadmap_v2.pdf]] · [[Physics_Path.pdf]] |
 | Electrodynamics | [[Electrodynamics_from_Zero.pdf]] |
 | Cheat sheets | [[Electricity_cheat_sheet.pdf]] · [[Mechanics_cheat_sheet.pdf]] · [[Probability and uncertainty cheat sheet.pdf]] |
 | Lessons | [[Probability lesson - Feynman chapter 6.pdf]] · [[Uncertainty and data analysis lesson.pdf]] · [[IPhO 2023 Problem 1 - Brownian motion.pdf]] |

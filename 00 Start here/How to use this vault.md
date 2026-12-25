@@ -25,8 +25,8 @@ Nothing to install: math, callouts, images and links all work in plain Obsidian.
 | `07 Projects` | one folder per experiment (note, `data/`, `code/`, `photos/`); `Explainers` for how-it-works notes |
 | `PDFs` | the original LaTeX PDFs (print these) |
 | `attachments` | all the drawings |
-| `templates` | experiment, lesson and weekly-log templates (not published) |
-| `private` | personal notes, e.g. my prompt; never uploaded to GitHub |
+| `templates` | experiment, lesson, weekly-log and study-note templates (not published) |
+| `private` | personal notes: my prompt, and `Study` with my review table and study notes; never uploaded to GitHub |
 
 ## Things that make it nicer
 
@@ -50,4 +50,4 @@ Nothing to install: math, callouts, images and links all work in plain Obsidian.
 
 - Paste an image: it goes into `attachments` automatically (already set in Settings → Files and links).
 - Templates: turn on Settings → Core plugins → **Templates** (the folder is already set to `templates`), then use the command "Insert template" in a new note.
-- Idea log: make a note per week with the *Weekly log* template, e.g. `Log 2027-01-05`, with the three wrap-up lines from the [[Physics Roadmap v2|roadmap]] routine.
+- Study notes: one short *chapter note* per session and at most two *problem cards* a week, as in the part "Notes and review" of the [[Physics Roadmap v5|roadmap]]. Once a week, a *Weekly log*, e.g. `Log 2027-01-02`.
